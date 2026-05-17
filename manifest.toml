@@ -1,0 +1,16 @@
+schema_version = 1
+
+[app]
+id = "hello-external"
+type = "app"
+name = "Hello External"
+entry = "main.py"
+version = "0.1.0"
+description = "Proof-of-concept: a Plexi app installed from an external GitHub repo."
+watch = true
+
+[app.capabilities]
+capabilities = []
+
+[launch]
+layout_hint = { side = "right", split = 0.5 }
